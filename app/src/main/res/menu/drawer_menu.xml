@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_profile"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Profile" />
+    <item
+        android:id="@+id/menu_earnings"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Earnings History" />
+    <item
+        android:id="@+id/menu_visits"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Visit History" />
+    <item
+        android:id="@+id/menu_support"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Support" />
+    <item
+        android:id="@+id/menu_settings"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Settings" />
+    <item
+        android:id="@+id/menu_logout"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Logout" />
+</menu>

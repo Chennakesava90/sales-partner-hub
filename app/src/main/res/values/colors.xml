@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Theme Colors -->
+    <color name="primary">#7B86E6</color> 
+    <color name="primaryDark">#5A67D8</color>
+    <color name="accent">#4FD1C5</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#121212</color> <!-- Main dark background -->
+    <color name="background_surface">#1E1E1E</color> <!-- For cards, dialogs -->
+
+    <!-- Text -->
+    <color name="textPrimary">#E0E0E0</color> <!-- Primary text on dark bg -->
+    <color name="textSecondary">#A0A0A0</color> <!-- Secondary text on dark bg -->
+
+    <!-- Standard Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- UI Specific Colors -->
+    <color name="colorOnlineGreen">#4CAF50</color>
+    <color name="colorFilterRed">#E57373</color>
+    <color name="colorGold">#FFC107</color>
+    <color name="colorBannerBlue">#1A237E</color>
+    <color name="colorCardGrey">#2C2C2C</color>
+    <color name="colorButtonYellow">#FFB300</color>
+    <color name="colorDivider">#424242</color>
+</resources>

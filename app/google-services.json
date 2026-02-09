@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438430429201",
+    "project_id": "salespartnerhub",
+    "storage_bucket": "salespartnerhub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438430429201:android:38644e44298f321b1541b0",
+        "android_client_info": {
+          "package_name": "com.example.salespartnerhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWJbHZOBFC_OEyHoWjXirA3AszAQsSWp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
